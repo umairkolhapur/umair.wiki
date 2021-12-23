@@ -3,8 +3,8 @@
 |Name|Address|Hobbies|Native|
 |----|-------|-------|-----|
 |1 Umair|Hubli,Dewangpeth|Football|Bijapur|
-|2 Yogesh|Hubli,Madihal|Cricket|Belgaum|
-|3 Ramprasad|Hubli,Hostel,kle|Games|Dharwad|
+|2 Yogesh|Hubli,Hostel,kle|Cricket|Belgaum|
+|3 Ramprasad|Hubli,Madhial|Games|Dharwad|
 
 
 
